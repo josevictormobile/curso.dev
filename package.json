@@ -6,7 +6,8 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "next dev",
-    "build": "next dev"
+    "build": "next build",
+    "start": "next start"
   },
   "author": "",
   "license": "MIT",
